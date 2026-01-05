@@ -1,0 +1,11 @@
+[package]
+name = "jpg2gif"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+image = { version = "0.25.0-preview.0" }
+gif = "0.12"
+glob = "0.3"
+clap = { version = "4", features = ["derive"]}
+chrono = "0.4"
